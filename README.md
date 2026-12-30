@@ -1,3 +1,5 @@
+![Tokenmeter: live token usage for Codex, Claude Code, Pi and Tau (sample data)](docs/header.png)
+
 # Tokenmeter
 
 Native Mac menu bar app showing token usage across Codex, Claude Code, Pi and Tau. Live, local, no network.
